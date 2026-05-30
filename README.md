@@ -33,4 +33,4 @@ Toute violation de ces conditions peut entraîner des poursuites conformément a
 
 ## Contact
 
-Pour toute demande d’autorisation, veuillez contacter l’auteur.
+Pour toute demande d’autorisation, veuillez contacter l’auteur. (discord:oqo__.)
